@@ -1,0 +1,8 @@
+{
+  "name": "Remix Fiscal Helm: Macro 2026 - Debt, Demographics \u0026 AI",
+  "description": "An interactive fiscal policy simulation for intermediate macroeconomics students. Steer the US debt-to-GDP trajectory through 2055 amidst demographic shifts, the AI automation revolution, and 2025/2026 fiscal crossroads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

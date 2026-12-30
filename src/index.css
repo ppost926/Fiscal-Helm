@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@media print {
+  @page {
+    margin: 0.6in;
+  }
+
+  body {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  header,
+  footer,
+  nav,
+  button,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  .print\:block {
+    display: block !important;
+  }
+
+  /* Ensure clean black-on-white typography across dark-themed cards when printing */
+  main *,
+  .scorecard-print-root,
+  .scorecard-print-root * {
+    background-color: transparent !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .scorecard-print-root {
+    position: static !important;
+    overflow: visible !important;
+    max-height: none !important;
+    width: 100% !important;
+  }
+
+  textarea,
+  input {
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+    padding: 6px 8px !important;
+  }
+}
